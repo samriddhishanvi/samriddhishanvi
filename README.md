@@ -34,8 +34,6 @@ An end-to-end fleet analytics application designed to examine transportation ope
 - Integrated machine learning-based delay prediction.
 - Developed interactive KPI visualisations using Streamlit.
 
-[View Project Repository](YOUR_REPOSITORY_LINK)
-
 ### PROFESSIONAL EXPERIENCE
 
 **Central Coalfields Limited (CCL)**  
