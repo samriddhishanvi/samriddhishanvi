@@ -47,4 +47,4 @@ Software Engineering · Data Science · Machine Learning · Data Engineering · 
 
 ### CONTACT
 
-[LinkedIn](linkedin.com/in/samriddhi-shanvi) · [Email](samriddhishanvi2109@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/samriddhi-shanvi/) · [Email](mailto:samriddhishanvi2109@gmail.com)
